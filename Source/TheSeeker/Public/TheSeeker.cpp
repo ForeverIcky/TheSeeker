@@ -1,0 +1,9 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+
+#include "TheSeeker.h"
+
+#include "Modules/ModuleManager.h"
+
+IMPLEMENT_PRIMARY_GAME_MODULE(FDefaultGameModuleImpl, TheSeeker, "TheSeeker");
+
+DEFINE_LOG_CATEGORY(LogTheSeeker);
