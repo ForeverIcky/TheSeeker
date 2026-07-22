@@ -2,11 +2,15 @@
 // Game mode class file
 
 #include "SeekerGameMode.h"
-
+#include "SeekerGameState.h"
 #include "TheSeeker.h"
+#include "SeekerCharacter.h"
 
 ASeekerGameMode::ASeekerGameMode()
 {
+    GameStateClass = ASeekerGameState::StaticClass();
+    PlayerControllerClass = ASeekerPlayerController::StaticClass();
+    DefaultPawnClass = ASeekerCharacter::StaticClass();
 }
 
 void ASeekerGameMode::BeginPlay()
