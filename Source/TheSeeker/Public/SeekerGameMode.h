@@ -17,7 +17,7 @@ class THESEEKER_API ASeekerGameState : public AGameStateBase
 
 public:
 
-    ASeekerGameState();
+    ASeekerGameMode();
 
 protected:
 
