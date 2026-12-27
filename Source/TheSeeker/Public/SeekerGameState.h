@@ -10,7 +10,7 @@
  * 
  */
 UCLASS()
-class THESEEKER_API ASeekerGameState : public AGameStateBase
+class THESEEKER_API ASeekerGameMode : public AGameStateBase
 {
 	GENERATED_BODY()
 	
