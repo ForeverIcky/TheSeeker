@@ -5,6 +5,7 @@
 #include "SeekerGameState.h"
 #include "TheSeeker.h"
 #include "SeekerCharacter.h"
+#include "SeekerPlayerController.h"
 
 ASeekerGameMode::ASeekerGameMode()
 {
