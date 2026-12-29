@@ -1,5 +1,4 @@
-// Fill out your copyright notice in the Description page of Project Settings.
-// This will be the component for skills or tech or whatever we call our secondary resource system.
+// This will be the component for skills or tech or whatever we call our secondary resource system. Figure it out later 4head.
 
 #pragma once
 
